@@ -4,12 +4,6 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="lRrU6_4lcdguDLEmfzVp-56" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.499;exitY=1.001;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" target="lRrU6_4lcdguDLEmfzVp-32" edge="1">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="470" y="170" as="sourcePoint" />
-            <mxPoint x="370" y="170" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="lRrU6_4lcdguDLEmfzVp-1" value="Staff" style="shape=table;startSize=30;container=1;collapsible=0;childLayout=tableLayout;strokeColor=default;fontSize=16;" parent="1" vertex="1">
           <mxGeometry x="40" y="20" width="180" height="190" as="geometry" />
         </mxCell>
